@@ -250,11 +250,12 @@ h1{
 footer{
   background-color: #4a2c1d;
   color: white;
-  height: 10vh;
+  min-height: 20vh;
   align-items: center;
   text-align: center;
   margin-top: 20px;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-evenly;
 }
 
@@ -266,8 +267,7 @@ footer .links{
 .intro-section{
   display: flex;
   width: 90%;
-  height: 45vh;
-  max-height: 55vh;
+  min-height: 45vh;
   padding: 15px  20px;
   justify-content: center;
   flex-wrap: wrap;
@@ -278,13 +278,20 @@ footer .links{
   background-repeat: no-repeat;
   background-size: cover;
   margin-top: 40px;
+  margin-bottom: 30px;
 }
 
 @media(min-width: 768px){
   .intro-section{
-    flex-direction:column
+    flex-direction:column;
+    width: 70%;
+  }
+
+  .menuCard{
+    width: 40%;
   }
 }
+
 .picture{
   width: 50%;
   height: auto;
