@@ -294,7 +294,7 @@ footer .links{
 @media(max-width: 767px){
   .intro-section{
     display:grid;
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: repeat(1, 50%);
     text-align: center;
     margin-left: auto;
     margin-right: auto;
@@ -303,7 +303,7 @@ footer .links{
 
   .list-display{
     display:grid;
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: repeat(1, 50%);
     margin-left: auto;
     margin-right: auto;
   }
