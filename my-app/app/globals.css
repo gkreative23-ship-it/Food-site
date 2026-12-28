@@ -307,20 +307,25 @@ footer .links{
 
   .picture{
     margin-top: 10px;
+    width: 200px;
   }
 
   .copy-area{ 
       margin-top: 10px;
+      width: 200px;
   }
 
   .list-display{
     display:grid;
-    grid-template-columns: 60%;
+    grid-template-columns: 70%;
+    margin-left: auto;
+    margin-right: auto;
   }
 
   footer{
     display:grid;
     grid-template-columns: repeat(2, 1fr);
+    padding-left: 10px;
   }
 }
 
