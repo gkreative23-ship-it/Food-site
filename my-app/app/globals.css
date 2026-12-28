@@ -1,0 +1,334 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #dfd5d5;
+  }
+}
+
+body{
+  background: #fbf3e6;
+}
+
+header{
+  padding: 1rem;
+  background-color: #1a1614;
+  color: #f6b21b;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+header nav{
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav :a{
+  color: #f6b21b;
+}
+
+h2{
+  color: #fbf3e6;
+}
+
+.hero-display{
+  height: 400px;
+  background-image:linear-gradient(rgba(163, 20, 15, 0.6), rgba(163, 20, 15, 0.6)), url(/Suya.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-display h2{
+  font-weight: 400;
+  font-size: 30px;
+  color: #ffffff;
+}
+
+.hero-display h3{
+  color: #fcfbfa;
+  font-size: 18px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: bold;
+}
+.hero-display button{
+  background-color: #f6b21b;
+  color: #1a1614;
+}
+
+.hero-display button:hover{
+  background-color: #d4560f;
+}
+
+.hero-h2{
+  margin-bottom: 20px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+h1{
+  font-weight: 900;
+  color: #ffffff;
+  font-size: 40px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.order-button{
+  width: 150px;
+  border-radius: 999px;
+  padding: 12px;
+  background-color: #a3140f;
+  margin-top: 5px;
+  transition: 0.5s ease-in-out;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.order-button:hover{
+  background-color: #f6b21b;
+}
+
+.order-btn{
+  margin-top: 20px;
+  width: 300px;
+  
+}
+
+.order-btn h3{
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+#website-name{
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 800;
+  color: #f6b21b;
+}
+
+.display-card{
+  width: 250px;
+  height: 250px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+
+.show-cards{
+  width: 90%;
+  min-height: 50vh;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 30px;
+}
+
+.show-cards img{
+  width: 80%;
+  height: auto;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+
+.button{
+  width: 12.5%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.button button{
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.list-display{
+  width: 90%;
+  min-height: 50vh;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 30px;
+}
+
+.menuCard{
+  width: 30%;
+  height: auto;
+  border-radius: 12px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.menuCard img {
+  width: 80%;
+  height: auto;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+
+.menuCard button{
+  width: 80%;
+  height: auto;
+  background-color: #a3140f;
+  margin-bottom: 20px;
+}
+
+.menuCard button:hover{
+  background-color: #f6b21b;
+  cursor: pointer;
+}
+
+.menuCard button:active{
+  background-color: #c8321e;
+}
+
+.menuCard h2{
+  text-align: center;
+  font-size: 16px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: 700;
+}
+
+.menuCard h3{
+  font-weight: bold;
+  font-family: 'Courier New', Courier, monospace;
+  color: #a3140f;
+}
+
+#menu-title{
+  font-weight: 600;
+  color: #fbf3e6;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 16px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+footer{
+  background-color: #4a2c1d;
+  color: white;
+  height: 10vh;
+  align-items: center;
+  text-align: center;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+footer .links{
+  display: flex;
+  flex-direction: column;
+}
+
+.intro-section{
+  display: flex;
+  width: 90%;
+  height: 45vh;
+  max-height: 55vh;
+  padding: 15px  20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-left: auto;
+  margin-right: auto;
+  background:linear-gradient(rgba(0,0,0,0.6), rgba(0, 0, 0, 0.6)), url(/Cinnamon-and-staranise.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-top: 40px;
+}
+
+.picture{
+  width: 50%;
+  height: auto;
+  text-align: center;
+}
+
+.picture h2{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 25px;
+  font-weight: bold;
+  margin-top: 100px;
+}
+
+.copy-area{
+  width: 50%;
+  height: auto;
+  text-align: center;
+  color: #a3140f;
+}
+
+.copy-area h2{
+  margin-top: 80px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.copy-area span{
+  color: #f6b21b;
+  display: block;
+}
+
+.copy-area p{
+  color: white;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.copy-area button{
+  margin-top: 10px;
+  padding: 0.75rem;
+  background-color: #f6b21b;
+  transition: 0.5s ease-in-out;
+  color: #1a1614;
+}
+
+.copy-area button:hover{
+  background-color: #d4560f;
+}
+
+.copy-area button:active{
+  background-color: #c8321e;
+}
