@@ -11,7 +11,7 @@ const menus: Menu[] = [
     { name: "Jellof Rice", image: "/Jellof-rice.jpg", price: 1500 },
     { name: "Spaghetti and peppered-chicken", image: "/Spaghetti-peppered-chicken.jpg", price: 2000 },
     { name: "Vegetable soup and eba", image: "/vegetable-soup.jpg", price: 1500 }
-];
+]
 
 export default function DishList() {
     return (
@@ -25,7 +25,7 @@ export default function DishList() {
                             <h3>{menu.price}</h3>
                             <OrderButton title="Order Now"/>
                         </div>
-                    ))};
+                    ))}
                 </div>
             </ul>
         </main>
