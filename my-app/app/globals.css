@@ -280,6 +280,11 @@ footer .links{
   margin-top: 40px;
 }
 
+@media(min-width: 768px){
+  .intro-section{
+    flex-direction:column
+  }
+}
 .picture{
   width: 50%;
   height: auto;
